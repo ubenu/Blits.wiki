@@ -10,7 +10,8 @@ _Welcome to the Blits wiki!_
 
 ***
 Here's a pic
-![Speculaasje](https://photos.google.com/photo/AF1QipNi22j6QrilUSPtsBebe1JyC2fjLSUBjrbGo-ae)
+
+![Speculaasje](https://lh3.googleusercontent.com/--6wg9UYXx30/WsOjc3gnPjI/AAAAAAAAF3E/WvFam1c7ikECJbl_Rif9BfF2QVavokhpwCJoC/w530-h733-n-rw/molen_speculaas.jpg)
 
 1. Welcome to the Blits wiki!
 
