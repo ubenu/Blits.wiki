@@ -11,7 +11,8 @@ _Welcome to the Blits wiki!_
 ***
 Here's a pic
 
-<img src="https://lh3.googleusercontent.com/--6wg9UYXx30/WsOjc3gnPjI/AAAAAAAAF3E/WvFam1c7ikECJbl_Rif9BfF2QVavokhpwCJoC/w530-h733-n-rw/molen_speculaas.jpg" width="48">
+<img src="https://lh3.googleusercontent.com/--6wg9UYXx30/WsOjc3gnPjI/AAAAAAAAF3E/WvFam1c7ikECJbl_Rif9BfF2QVavokhpwCJoC/w530-h733-n-rw/molen_speculaas.jpg" 
+width="250">
 
 1. Welcome to the Blits wiki!
 
